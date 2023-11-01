@@ -1,3 +1,4 @@
 # Changelog
 
 - 2023-10-29: update license headers
+- 2023-11-01: add pinata upload helper
