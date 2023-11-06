@@ -6,3 +6,4 @@
 - 2023-11-01: add batch mint support
 - 2023-11-05: clean up unused imports
 - 2023-11-05: update README with setup instructions
+- 2023-11-06: document deployment steps
