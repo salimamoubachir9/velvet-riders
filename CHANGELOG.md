@@ -8,3 +8,4 @@
 - 2023-11-05: update README with setup instructions
 - 2023-11-06: document deployment steps
 - 2023-11-06: add security notes
+- 2023-11-06: refactor contract for gas efficiency
