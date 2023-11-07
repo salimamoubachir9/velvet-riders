@@ -10,3 +10,4 @@
 - 2023-11-06: add security notes
 - 2023-11-06: refactor contract for gas efficiency
 - 2023-11-07: add events for tracking
+- 2023-11-07: add whitelist merkle verification
